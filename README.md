@@ -1,12 +1,12 @@
-## About me on short
+### 👋 Hello, I'm Justin!
 
-I’m a Computer Science graduate who stumbled into Artificial Intelligence but never looked back.
-
-What began as an interest quickly escalated into an obsession. I learned that AI is not simply about creating models or extracting metrics; it is about recognizing opportunities that are not immediately apparent and making them work reliably.
-
-Throughout my Master's program, I am currently exploring areas such as knowledge representation and reasoning, computer vision, machine learning, data mining, natural language processing, multi-agent systems, neural networks, self-organizing systems, and software verification.
-
-My page will feature a variety of projects, and I intend for that to continue.
+- 🎓 Computer Science graduate
+- 🧠 Second-year Master's student in Artificial Intelligence
+- 🔭 Exploring new possibilities and opportunities
+- 🌱 Continuously learning and expanding my knowledge
+- 🤝 Interested in contributing to open-source projects
+- 💻 Building projects and experimenting with new ideas
+- 🛠️ Programming languages, frameworks, libraries, and tools I've worked with, focusing on those most relevant to me today.
 
 ## Technical Stack
 
