@@ -12,4 +12,3 @@
   <source media="(max-width: 600px)" srcset="./icons/gallery/mobile.svg">
   <img src="./icons/gallery/desktop.svg" alt="Technology stack: Python, AI, data, web, native development, infrastructure, and engineering tools.">
 </picture>
-C
